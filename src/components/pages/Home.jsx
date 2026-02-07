@@ -1,6 +1,6 @@
-import HeroSection from "./components/Home/HeroSection";
-import WhoWeAre from "./components/Home/WhoWeAre";
-import MiniServices from "./components/Home/MiniServices";
+import HeroSection from "../Home/HeroSection";
+import WhoWeAre from "../Home/WhoWeAre";
+import MiniServices from "../Home/MiniServices";
 
 export default function Home() {
   return (
@@ -11,3 +11,4 @@ export default function Home() {
     </>
   );
 }
+
